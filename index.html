@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Приглашение для тебя 💖</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #1e1e2f, #3a3a6b);
+    color: white;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.container {
+    max-width: 600px;
+    animation: fadeIn 2s ease-in-out;
+}
+
+h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+button {
+    padding: 15px 30px;
+    font-size: 18px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    background-color: #ff4d6d;
+    color: white;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #ff1e4d;
+    transform: scale(1.1);
+}
+
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+.heart {
+    position: absolute;
+    color: #ff4d6d;
+    animation: float 6s linear infinite;
+}
+
+@keyframes float {
+    0% {transform: translateY(100vh);}
+    100% {transform: translateY(-10vh);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Для самой особенной 💕</h1>
+
+    <p>
+        Я долго думал, как пригласить тебя так,  
+        чтобы это было не просто сообщением,  
+        а чем-то особенным…  
+        <br><br>
+        Поэтому я сделал для тебя этот маленький сайт.
+        <br><br>
+        Я приглашаю тебя на свидание.  
+        Только ты и я.  
+        Уютная атмосфера, разговоры, улыбки  
+        и вечер, который я хочу провести рядом с тобой.
+        <br><br>
+        Ты согласна сделать этот вечер нашим? ❤️
+    </p>
+
+    <button onclick="alert('Я буду самым счастливым человеком ❤️')">
+        Да, я согласна 💖
+    </button>
+</div>
+
+<script>
+for (let i = 0; i < 25; i++) {
+    let heart = document.createElement("div");
+    heart.innerHTML = "❤";
+    heart.className = "heart";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (Math.random() * 20 + 10) + "px";
+    heart.style.animationDuration = (Math.random() * 3 + 3) + "s";
+    document.body.appendChild(heart);
+}
+</script>
+
+</body>
+      </html>
